@@ -1,0 +1,6 @@
+scriptureinsight/
+├── Gemfile
+├── app.rb
+├── config.ru
+├── public/
+└── views/
